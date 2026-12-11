@@ -1,9 +1,8 @@
 /*
  File: Titan.sv
  Multicore Hadi-V SoC AlphaTitan
- Organization: Alpha Science Lab
  October 2026
- Author: Md. Mosharrof, Jubayer Fahad
+ Author: Md. Jannatul Nayem
 */
 
 module Titan #(
