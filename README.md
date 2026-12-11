@@ -1,30 +1,19 @@
-# AlphaTitan SoC
-
-### Microcontroller Design, Lab: HaDes-V (Adapted Work)
-
-![image](https://www.scheipel.com/wp-content/uploads/2024/12/hades_logo.svg)
-
-This repository is based on the **HaDes-V Open Educational Resource (OER)** developed by **Tobias Scheipel**, David Beikircher, and Florian Riedl from the Embedded Architectures & Systems Group at **Graz University of Technology**.
-
-We gratefully acknowledge and credit the original authors for making this resource publicly available under an open license. Their work provides a structured and highly effective foundation for learning processor design, and it has significantly contributed to our development process.
-
+# Titan SoC
 > This repository contains adaptations and extensions built upon the original HaDes-V framework for educational and research purposes.
 
 ---
 
-**Alpha Titan** is a quad-core RISC-V System-on-Chip (SoC) developed at **Alpha Science Lab, Mymensingh Engineering College**. The project builds upon **Hadi-V**, an in-house-developed RISC-V processor core, and explores multicore system organization inspired by the microarchitecture and system-level design philosophy of **OpenTitan**.
+**Titan** is a quad-core RISC-V System-on-Chip (SoC). The project builds upon **Hadi-V**, an in-house-developed RISC-V processor core, and explores multicore system organization.
 
-Alpha Titan extends the single-core Hadi-V processor into a four-core system, providing a platform for exploring multicore processor integration, shared system resources, interconnect design, and scalable hardware architectures.
+Titan extends the single-core Hadi-V processor into a four-core system, providing a platform for exploring multicore processor integration, shared system resources, interconnect design, and scalable hardware architectures.
 
 This repository contains adaptations and extensions of Hadi-V for educational and research purposes.
 
 ---
 
-## About AlphaTitan SoC
+## About Titan SoC
 
-**AlphaTitan** is a quad-core RISC-V SoC built around four instances of the Hadi-V processor core. The project draws architectural inspiration from OpenTitan, particularly its approach to organizing processor-centric systems and integrating hardware components into a cohesive SoC.
-
-While Hadi-V provides the single-core processing foundation, AlphaTitan focuses on extending that foundation into a multicore system.
+While Hadi-V provides the single-core processing foundation, Titan focuses on extending that foundation into a multicore system.
 
 The project aims to develop practical experience in multicore architecture, hardware integration, and SoC design while contributing to the growth of indigenous deep-technology capabilities in Bangladesh.
 
@@ -40,11 +29,10 @@ The project aims to develop practical experience in multicore architecture, hard
 - Dynamic branch prediction
 - Modular and extensible
 
-### SoC — AlphaTitan
+### SoC
 
 - Four Hadi-V processor cores
 - Multicore RISC-V architecture
-- System-level design inspired by OpenTitan
 - Integration of multiple processor cores into a unified SoC
 - A platform for investigating multicore execution and shared hardware resources
 
@@ -55,13 +43,13 @@ The project aims to develop practical experience in multicore architecture, hard
 - **Processor Core:** Hadi-V's initial design phase completed.
 - **Core Verification:** Hadi-V functionally verified using the verification platform provided by Graz University of Technology.
 - **FPGA Deployment:** Hadi-V successfully deployed on the Tang Nano9K FPGA board.
-- **Multicore SoC:** AlphaTitan builds upon the Hadi-V core to develop a quad-core system. SoC-level verification and FPGA deployment status shall be updated as development progresses.
+- **Multicore SoC:** Titan builds upon the Hadi-V core to develop a quad-core system. SoC-level verification and FPGA deployment status shall be updated as development progresses.
 
 ---
 
 ## Design Philosophy
 
-AlphaTitan represents an effort to move beyond standalone processor design toward complete system-on-chip engineering.
+Titan represents an effort to move beyond standalone processor design toward complete system-on-chip engineering.
 
 The project explores the challenges involved in integrating multiple processor cores into a unified system, including:
 
@@ -72,7 +60,7 @@ The project explores the challenges involved in integrating multiple processor c
 - Hardware verification and system-level debugging
 - FPGA-based prototyping and hardware realization
 
-Inspired by OpenTitan's system-level architectural approach, AlphaTitan serves as an educational and research platform for understanding how processor cores become part of a larger computing system.
+Inspired by OpenTitan's system-level architectural approach, Titan serves as an educational and research platform for understanding how processor cores become part of a larger computing system.
 
 Our broader objective is to strengthen local expertise in processor architecture, VLSI, and SoC design, contributing to the development of Bangladesh's indigenous semiconductor and deep-technology ecosystem.
 
@@ -80,7 +68,7 @@ Our broader objective is to strengthen local expertise in processor architecture
 
 ## Getting Started
 
-This section describes the basic workflow for setting up the development environment, running simulations, and synthesizing the design. The commands below reflect the inherited Hadi-V build flow; AlphaTitan's multicore targets may require additional configuration.
+This section describes the basic workflow for setting up the development environment, running simulations, and synthesizing the design. The commands below reflect the inherited Hadi-V build flow; Titan's multicore targets may require additional configuration.
 
 ### 1. Prerequisites
 
@@ -115,7 +103,7 @@ make test/c/<test_name>
 
 These targets compile the program, generate memory initialization files, and run the simulation using Verilator.
 
-Check the repository's test configuration to determine whether a given test targets a single Hadi-V core or the complete AlphaTitan SoC.
+Check the repository's test configuration to determine whether a given test targets a single Hadi-V core or the complete Titan SoC.
 
 ### 5. View Waveforms
 
@@ -141,7 +129,7 @@ Use the available testbenches to verify processor functionality and, where suppo
 make synthesis
 ```
 
-This invokes the configured Xilinx Vivado flow. Ensure that the selected top-level module, constraints, and synthesis configuration target AlphaTitan rather than the original single-core Hadi-V design.
+This invokes the configured Xilinx Vivado flow. Ensure that the selected top-level module, constraints, and synthesis configuration target Titan rather than the original single-core Hadi-V design.
 
 ### 8. Clean Build Files
 
@@ -153,27 +141,18 @@ make clean
 
 - Generated build artifacts are stored in the `build/` directory.
 - Waveform save configurations are located in the `saves/` directory.
-- Available commands and target names may change as Alpha Titan's build and verification infrastructure evolves.
+- Available commands and target names may change as Titan's build and verification infrastructure evolves.
 
 ---
 
 ## Acknowledgments
 
-We gratefully acknowledge:
+Gratefully acknowledge:
 
 - **Tobias Scheipel, David Beikircher, Florian Riedl, and the Embedded Architectures & Systems Group at Graz University of Technology** for developing the original HaDes-V open educational resource.
-- The **OpenTitan project and its contributors** for their work on open-source silicon design and system-level architectural concepts that inspire Alpha Titan.
-- Our mentors, collaborators, and peers at Alpha Science Lab.
 - The broader academic and open-source hardware communities.
-
-AlphaTitan builds upon existing open-source educational work. We acknowledge the original authors and their contributions while continuing to develop our own multicore processor and SoC capabilities.
 
 Please refer to the original project's license and applicable upstream licensing terms when using or redistributing adapted materials.
 
----
-
-**Alpha Science Lab**
-
-*Mymensingh Engineering College, Bangladesh*
 
 *Building indigenous capabilities in processor architecture, multicore systems, and semiconductor engineering.*
