@@ -1,9 +1,8 @@
 /*
  File: aetherlink.sv
  Multi-master Wishbone interconnect
- Organization: Alpha Science Lab
  October 2026
- Author: Md. Mosharrof, Jubayer Fahad
+ Author: Md. Jannatul Nayem
 */
 
 module aetherlink #(
