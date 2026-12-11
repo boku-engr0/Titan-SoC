@@ -1,8 +1,8 @@
-# AlphaTitan Multicore Execution Demo
+# Titan Multicore Execution Demo
 
 ## **Purpose**
 
-This document captures the original execution plan for the AlphaTitan multicore demonstration and is intended to match the intended command flow exactly. The focus is on the behavioral sequence, not on the low-level RTL implementation details.
+This document captures the original execution plan for the Titan multicore demonstration and is intended to match the intended command flow exactly. The focus is on the behavioral sequence, not on the low-level RTL implementation details.
 
 The design uses four harts:
 - Hart 0 = orchestrator / master
