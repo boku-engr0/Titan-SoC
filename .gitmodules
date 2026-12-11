@@ -4,5 +4,5 @@
 	branch = main
 [submodule "external/bifrost"]
 	path = external/bifrost
-	url = https://github.com/Alpha-Science-Lab/bifrost.git
+	url = https://github.com/boku-engr0/bifrost.git
 	branch = main
